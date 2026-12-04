@@ -10,7 +10,6 @@
 // console.log(12);
 
 // console.log(12 + 3);
-
 //
 // console.log(15);
 
@@ -65,3 +64,6 @@ console.log(e);
 // const f; //! SyntaxError: Missing initializer in const declaration
 
 //* diff : let const var
+
+//to check diff in git
+
